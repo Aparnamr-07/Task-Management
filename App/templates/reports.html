@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Completion Reports</h2>
+
+<table class="table">
+  <thead><tr><th>Task</th><th>User</th><th>Worked Hours</th><th>Report</th></tr></thead>
+  <tbody>
+    {% for t in tasks %}
+    <tr>
+      <td>{{ t.title }}</td>
+      <td>{{ t.assigned_to.username }}</td>
+      <td>{{ t.worked_hours }}</td>
+      <td>{{ t.completion_report }}</td>
+    </tr>
+    {% empty %}
+      <tr><td colspan="4">No completed tasks yet.</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

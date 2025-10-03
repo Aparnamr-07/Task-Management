@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Dashboard</h2>
+{% if user.is_superuser %}
+  <div class="card">
+    <p>Total users: {{ total_users }}</p>
+    <p>Total tasks: {{ total_tasks }}</p>
+  </div>
+{% endif %}
+{% if tasks %}
+  <h3>Your Tasks</h3>
+  <div class="task-grid">
+    {% for t in tasks %}
+      <div class="task-card">
+        <h4>{{ t.title }}</h4>
+        <p>{{ t.description|truncatechars:120 }}</p>
+        <p>Status: {{ t.status }}</p>
+        <a href="{% url 'task_detail' t.id %}">Open</a>
+      </div>
+    {% endfor %}
+  </div>
+{% endif %}
+{% endblock %}

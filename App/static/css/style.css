@@ -1,0 +1,176 @@
+/* Basic UI for admin panel & pages */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #f5f7fb;
+  color: #333;
+}
+.navbar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 20px;
+  background:black;
+  color:#fff;
+  height: 80px;
+}
+.navbar .logo a { 
+  color: #fff; 
+  text-decoration:none; 
+  font-weight:800; 
+  font-size:25px; 
+}
+.nav-links { 
+  list-style:none; 
+  display:flex; 
+  margin:0; 
+  padding:0; 
+  font-size: 18px;
+  gap: 7px;
+}
+.nav-links li { 
+  margin-left:18px; 
+}
+.nav-links a { 
+  color:#fff; 
+  text-decoration:none; 
+}
+.container { 
+  padding: 24px; 
+}
+.hero { 
+  text-align:center;
+  padding:40px; 
+  background:#fff; 
+  border-radius:8px; 
+  margin:20px auto; 
+}
+.card, .table, .login { 
+  background:#fff; 
+  padding:16px; 
+  border-radius:8px; 
+  box-shadow:0 2px 6px rgba(0,0,0,0.05); 
+}
+.table { 
+  width:100%; 
+  border-collapse:collapse; 
+  margin-top:12px; 
+}
+.table th, .table td { 
+  padding:8px 10px; 
+  border-bottom:1px solid #eee; 
+  text-align:left; 
+}
+.btn { 
+  display:inline-block; 
+  padding:8px 14px; 
+  background:forestgreen; 
+  color:black; 
+  border-radius:6px; 
+  text-decoration:none; 
+  border:none; 
+  cursor:pointer; 
+}
+
+
+.task-grid { 
+  display:flex; 
+  gap:12px; 
+  flex-wrap:wrap; 
+}
+.task-card { 
+  width:220px; 
+  padding:12px; 
+  background:#fff; 
+  border-radius:8px; 
+  box-shadow:0 1px 4px rgba(0,0,0,0.06); 
+}
+.login { 
+  width:320px; 
+  margin:40px auto; 
+}
+.login label { 
+  display:block; 
+  margin-top:8px; 
+}
+.login input, textarea, select { 
+  width:100%; 
+  padding:8px; 
+  margin-top:6px; 
+  border-radius:6px; 
+  border:1px solid #ddd; 
+}
+.messages .msg { 
+  margin-bottom:8px; 
+  padding:8px; 
+  border-radius:6px; 
+}
+.msg.error { 
+  background:#fdecea; 
+  color:#b00020; 
+}
+.msg.success { 
+  background:#e6fffa; 
+  color:#006644; 
+}
+.features {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.features h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.features .subtitle {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+.feature-card .icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.feature-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 40px;
+}

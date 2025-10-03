@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block title %}Home - Task Manager{% endblock %}
+{% block content %}
+<div class="hero">
+  <h1>Welcome to your smarter Task Management</h1>
+  <p>Track tasks, collect completion reports, and log work hours with clarity. Beautiful UI, faster workflows, and clear accountability — all in one place.</p>
+  {% if not user.is_authenticated %}
+    <a class="btn" href="{% url 'login' %}">Get Started</a>
+  {% endif %}
+</div>
+<section class="features">
+    <h2>Built for focus and speed</h2>
+    <p class="subtitle">Everything you need to run a reliable task workflow.</p>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="icon">✅</div>
+        <h3>Effortless Tracking</h3>
+        <p>Create, assign, and reorder tasks in seconds with keyboard-first controls.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">⏱️</div>
+        <h3>Time & Worklogs</h3>
+        <p>Log hours without friction and keep a clear, auditable history.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="icon">📊</div>
+        <h3>Insightful Reports</h3>
+        <p>Understand completion trends and team velocity at a glance.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 TaskFlow. All rights reserved.</p>
+  </footer>
+{% endblock %}
